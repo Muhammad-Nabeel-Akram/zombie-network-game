@@ -2,6 +2,18 @@
 
 A Windows desktop strategy game built with C++20 and SFML 3.1. Defend a connected city network from an outbreak by assigning orders, protecting locations, managing specialists, and deciding which roads to reinforce or sacrifice. The campaign currently contains two chapters and twelve missions.
 
+## Data structures and algorithms
+
+I built Zombie Network using data structures concepts as a practical part of the game’s simulation and systems. The main concepts used are:
+
+- **Graph with adjacency lists** — represents locations and the roads connecting them.
+- **Hash table with separate chaining** — looks up locations by name.
+- **Linked-list queues** — process radio messages, refugee convoys, and breadth-first search frontiers.
+- **Linked-list stack** — stores tactical orders so the player can undo them.
+- **Array-backed max heap** — ranks vulnerable locations by risk so the highest-risk locations can be reviewed first.
+- **Binary search tree** — stores and orders leaderboard scores.
+- **Breadth-first search (BFS)** — explores the road network and calculates hop distances used by the simulation and tactical information.
+
 ## Build
 
 1. Install Visual Studio 2022 with the **Desktop development with C++** workload.
