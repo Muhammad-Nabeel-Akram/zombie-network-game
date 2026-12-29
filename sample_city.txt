@@ -1,0 +1,28 @@
+# Sample city for Zombie Network (load with main menu option 3)
+# Format: N, then N lines "name|population", then M, then M lines "a b"
+10
+Airport|1300
+Hospital|900
+Market|1400
+School|1100
+Factory|500
+Harbor|700
+Stadium|2000
+Station|1200
+Mall|1600
+Suburb|1800
+14
+1 8
+2 3
+2 8
+3 4
+3 9
+4 10
+5 8
+5 6
+6 7
+7 9
+8 9
+9 10
+1 6
+2 4

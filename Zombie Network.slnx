@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Zombie Network.vcxproj" Id="b65c4994-136f-4b9a-b230-11dffbd318c8" />
+</Solution>

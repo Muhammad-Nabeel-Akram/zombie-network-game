@@ -1,0 +1,30 @@
+# Visual Studio and generated build output
+.vs/
+**/x64/
+**/x86/
+**/Debug/
+**/Release/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog/
+*.lastbuildstate
+
+# Per-player local data
+campaign_missions.txt
+campaign_progress.txt
+leaderboard.txt
+settings.txt
+
+# Licensed Windows font files are not redistributed
+assets/fonts/*.ttf
+assets/fonts/*.TTF
